@@ -1,0 +1,81 @@
+function opened_folder() {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("security").style.display = "flex";
+    document.getElementById("security").style.flexDirection = "column";
+    if (window.innerWidth >= 1000) {
+        document.getElementById("left_side").style.display = "flex";
+        document.getElementById("left_side").classList.add("center");
+    };
+}
+
+function security_pass(birthday, since, name) {
+    if (birthday == '2007-08-15' && since == '2025-07-19' && name == 'Rozalia') {
+        document.getElementById("security").style.display = "none";
+        document.getElementById("summary").style.display = "flex";
+        document.getElementById("summary").classList.add("center");
+    } else {
+        document.getElementById("alert").classList.add("show");
+    }
+}
+
+function open_files(check) {
+    if (check) {
+        const controls = document.querySelectorAll(".controls");
+        controls.forEach(control => {
+            control.classList.remove("disabled");
+        });
+        document.getElementById("summary").style.display = "none";
+    }
+}
+
+function close_previous_tabs(mobile, setTab) {
+    const articles = document.querySelectorAll(".articleTab");
+    articles.forEach(article => {
+        article.classList.remove("show");
+        article.classList.remove("active");
+    });
+    const choices = document.querySelectorAll(".choice");
+    choices.forEach(choice => {
+        choice.classList.remove("active");
+    });
+
+    if (mobile) {
+        switch (setTab) {
+            case 'events':
+                const eventTabs = document.querySelectorAll(".navTabEvents");
+                eventTabs.forEach(navTab => {
+                    navTab.classList.add("show");
+                    navTab.classList.add("active");
+
+                });
+                break;
+            case 'persons':
+                const personsTabs = document.querySelectorAll(".navTabPersons");
+                personsTabs.forEach(navTab => {
+                    navTab.classList.add("show");
+                    navTab.classList.add("active");
+
+                });
+                break;
+            case 'places':
+                const placesTabs = document.querySelectorAll(".navTabPlaces");
+                placesTabs.forEach(navTab => {
+                    navTab.classList.add("show");
+                    navTab.classList.add("active");
+
+                });
+                break;
+
+            default:
+                break;
+        }
+    }
+}
+
+function close_navTabs() {
+    const navTabs = document.querySelectorAll(".navTabMobile");
+    navTabs.forEach(navTab => {
+        navTab.classList.remove("show");
+        navTab.classList.remove("active");
+    });
+}

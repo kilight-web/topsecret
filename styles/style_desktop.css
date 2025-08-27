@@ -1,0 +1,66 @@
+@media screen and (min-width: 1000px) {
+    #right_side {
+        display: flex;
+        border-left: 1px solid rgba(7, 7, 7, 0.83);
+        border-bottom-right-radius: 10px;
+    }
+
+    #left_side {
+        display: none;
+        border-right: 1px solid rgba(7, 7, 7, 0.83);
+        border-bottom-left-radius: 10px;
+        border-top-left-radius: 10px;
+    }
+
+    #security {
+        width: 500px;
+        height: 500px;
+    }
+
+    #left_side,
+    #right_side {
+        width: 550px;
+        height: 600px;
+    }
+
+    .intro_img {
+        width: 550px;
+    }
+
+    #folder {
+        flex-direction: row;
+    }
+
+    #control_panel_mobile {
+        display: none;
+    }
+
+    #control_panel_desktop {
+        display: flex;
+        flex-direction: column;
+        max-width: fit-content;
+    }
+
+    a>img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .nav-pills .nav-link.controls {
+        border-bottom-left-radius: 0px;
+        border-top-left-radius: 0px;
+    }
+
+    .gallery_img>img {
+        height: 300px;
+    }
+
+    .mobile_buffer {
+        display: none;
+    }
+
+    .desktop_buffer{
+        height: 150px;
+        display: block;
+    }
+}

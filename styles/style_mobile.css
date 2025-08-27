@@ -1,0 +1,95 @@
+@media screen and (max-width: 1000px) {
+    #security {
+        width: 300px;
+        height: 600px;
+    }
+
+    #right_side {
+        width: 350px;
+        min-height: 700px;
+        max-height: fit-content;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        border-top-left-radius: 1px;
+        border-bottom-left-radius: 1px;
+    }
+
+    #left_side {
+        display: none;
+    }
+
+    .intro_img {
+        width: 350px;
+    }
+
+    #intro {
+        height: 700px;
+    }
+
+    #folder {
+        flex-direction: column;
+    }
+
+    #control_panel_mobile {
+        display: flex;
+        flex-direction: row;
+        max-width: fit-content;
+    }
+
+    #control_panel_desktop {
+        display: none;
+    }
+
+    a>img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .nav-pills .nav-link.controls {
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 0px;
+    }
+
+    .gallery_img>img {
+        width: 250px;
+    }
+
+    .mobile_buffer_piotr {
+        height: 300px;
+        display: block;
+    }
+
+    .mobile_buffer_sobi {
+        height: 200px;
+        display: block;
+    }
+    
+    .mobile_buffer_prince {
+        height: 250px;
+        display: block;
+    }
+    
+    .mobile_buffer_arendel {
+        height: 500px;
+        display: block;
+    }
+    
+    .mobile_buffer_grill {
+        height: 1050px;
+        display: block;
+    }
+    
+    .mobile_buffer_kuba {
+        height: 600px;
+        display: block;
+    }
+    
+    .mobile_buffer_jagoda {
+        height: 700px;
+        display: block;
+    }
+    
+    .desktop_buffer{
+        display: none;
+    }
+}

@@ -1,0 +1,166 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html,
+body {
+    background-color: black;
+    height: 100%;
+}
+
+#folder {
+    display: flex;
+    max-width: fit-content;
+    margin: auto;
+}
+
+#left_side,
+#right_side {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2) inset, 0 6px 20px 0 rgba(0, 0, 0, 0.19) inset;
+    background-color: rgb(227, 182, 57);
+}
+
+#security,
+#summary {
+    display: none;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    display: table;
+}
+
+.wrapper {
+    display: table-cell;
+    height: 100%;
+    vertical-align: middle;
+}
+
+.stardos-stencil-regular {
+    font-family: "Stardos Stencil", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.stardos-stencil-bold {
+    font-family: "Stardos Stencil", system-ui;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.oranienbaum-regular {
+    font-family: "Oranienbaum", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.nav-pills .nav-link.active.controls {
+    background-color: #e2ad1a;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2) inset, 0 6px 20px 0 rgba(0, 0, 0, 0.19) inset;
+}
+
+.nav-pills .nav-link.controls {
+    background-color: #9a5f00;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2) inset, 0 6px 20px 0 rgba(0, 0, 0, 0.19) inset;
+}
+
+.nav-pills .nav-link.controls:hover {
+    background-color: #9a5f00a4;
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.open_button:hover {
+    background-color: #00000018;
+    border: 5px dashed #4c0000;
+    color: #4c0000;
+}
+
+.open_button {
+    width: 240px;
+    height: 80px;
+    font-size: 40px;
+    border: 5px dashed #C90000;
+    background-color: #00000000;
+    color: #C90000;
+    border-radius: 5px;
+}
+
+.form-floating {
+    padding: 10px;
+}
+
+.function_button {
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 5px;
+    margin: 10px;
+    border: none;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2) inset, 0 6px 20px 0 rgba(0, 0, 0, 0.19) inset;
+    background-color: #C90000;
+}
+
+.function_button:hover {
+    border: 2px solid #4c0000;
+}
+
+.choice {
+    border-radius: 5px;
+}
+
+.nav-pills .nav-link.active.choice {
+    background-color: #c28c35;
+    color: white;
+}
+
+.nav-pills .nav-link.choice {
+    background-color: #d79a3800;
+    color: black;
+    font-size: 30px;
+}
+
+.nav-pills .nav-link.choice:hover {
+    background-color: #d79a3891;
+}
+
+.articleTab>h1 {
+    font-size: 25px;
+}
+
+.articleTab>p {
+    font-size: 15px;
+}
+
+.modal-body {
+    background-color: #c28c35;
+}
+
+.modal-header,
+.modal-footer {
+    background-color: #a7792e;
+}
+
+.modal-header,
+.modal-body,
+.modal-footer {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2) inset, 0 6px 20px 0 rgba(0, 0, 0, 0.19) inset;
+}
+
+.gallery {
+    padding: 10px;
+}
+
+.gallery_img {
+    background-color: white;
+    padding: 10px;
+    padding-bottom: 30px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
